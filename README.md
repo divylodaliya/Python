@@ -1,0 +1,2 @@
+# Python
+Daily Python progress.
