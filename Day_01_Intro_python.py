@@ -14,3 +14,20 @@ print("Hello, Python!")
 print(7)
 print(17*13)
 print("Bye")
+
+
+# This is single line comment
+print("This is a print statement")
+
+# Escape Sequence character
+#\n - New Line
+print("Hey I am a \"good boy\"\nand cute boy")
+
+#\r - Carrige return
+print("hello \r world")
+
+#\t - Tab
+print("Hello\twolrd")
+
+#\b - backspace
+print("Hello \bworld")
